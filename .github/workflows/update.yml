@@ -2,8 +2,8 @@ name: Update TKR signature
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '23 6 * * *'
+schedule:
+  - cron: '23 * * * *'
 
 permissions:
   contents: read
